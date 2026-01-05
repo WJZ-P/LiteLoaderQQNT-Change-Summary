@@ -8,5 +8,5 @@ function hexToAnsi(hex) {
 }
 
 export function pluginLog(message) {
-    return console.log(pluginName + message)
+    // return console.log(pluginName + message)
 }

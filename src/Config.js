@@ -23,9 +23,9 @@ class Config {
             pluginLog('配置文件创建成功')
         } else {
             Object.assign(this.config, JSON.parse(fs.readFileSync(this.config.configPath, 'utf-8')))
-            pluginLog('当前的配置文件为')
-            console.log(this.config)
-            pluginLog('配置初始化完毕')
+            // pluginLog('当前的配置文件为')
+            // console.log(this.config)
+            // pluginLog('配置初始化完毕')
         }
     }
 

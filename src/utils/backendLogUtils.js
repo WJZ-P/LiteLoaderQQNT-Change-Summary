@@ -6,6 +6,6 @@ function hexToAnsi(hex) {
     return `\x1b[38;2;${r};${g};${b}m`;
 }
 function pluginLog(message){
-    return console.log(pluginName+message)
+    // return console.log(pluginName+message)
 }
 module.exports={pluginLog}

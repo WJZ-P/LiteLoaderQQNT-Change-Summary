@@ -20,8 +20,8 @@ export const onSettingWindowCreated = async view => {
 
         // myListener.onLoad()//调用监听器
     } catch (e) {
-        setInterval(() => {//防止调试未打开就已经输出，导致捕获不到错误
-            console.log(e)
+        setInterval(() => {
+             console.log(e)
         }, 1000)
     }
 }
